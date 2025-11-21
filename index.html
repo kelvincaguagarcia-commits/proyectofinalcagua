@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="miscript.js"></script>
+    <link rel="stylesheet" href="estilos.css">
+    <title>Cambio de Color</title>
+</head>
+
+<body>
+    <div id="cabecera">
+        <h1>JavaScript</h1>
+    </div>
+
+    <div id="menu">
+        <a href="index.html" class="item_menu">CAMBIO DE COLOR</a>
+        <a href="funciones.html" class="item_menu">FUNCIONES</a>
+    </div>
+
+    <label>Seleccione:</label>
+    <select id="selectColor">
+        <option value="red">Rojo</option>
+        <option value="yellow">Amarillo</option>
+        <option value="blue">Azul</option>
+    </select>
+
+    <button onclick="cambiarColor()">Mostrar</button>
+
+    <div id="cuadroColor" style="width: 200px; height: 200px; margin-top: 20px; background: gray;">
+    </div>
+</body>
+</html>

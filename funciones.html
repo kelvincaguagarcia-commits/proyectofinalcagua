@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="miscript.js"></script>
+    <link rel="stylesheet" href="estilos.css">
+    <title>Cambio de Vehiculos</title>
+</head>
+
+<body>
+    <div id="cabecera">
+        <h1>JavaScript</h1>
+    </div>
+
+    <div id="menu">
+        <a href="index.html" class="item_menu">CAMBIO DE COLOR</a>
+        <a href="funciones.html" class="item_menu">FUNCIONES</a>
+    </div>
+
+    <label>Seleccione:</label>
+    <select id="selectImagen">
+        <option value="carro.jpg">Carro</option>
+        <option value="moto.jpg">Moto</option>
+        <option value="bicicleta.jpg">Bicicleta</option>
+    </select>
+
+    <button onclick="mostrarImagen()">Mostrar</button>
+
+    <div id="cuadroImagen"
+        style="width: 300px; height: 200px; background-size: contain; background-repeat: no-repeat; background-position: center; margin-top: 20px;">
+    </div>
+
+</body>
+</html>
